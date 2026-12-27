@@ -26,6 +26,12 @@ import { turned, unturn } from './voxels.js';
 
 const HALF = TILE / 2;
 const QUARTER = TILE / 4;
+const HALFWAY = [
+  [0, -0.5],
+  [0.5, 0],
+  [0, 0.5],
+  [-0.5, 0],
+]; // from the middle of a tile to each of its sides
 const MARGIN = 200; // how much farther than the window a sheet goes, on each side, in the screen's dots
 export const ZOOMS = [0.25, 0.5, 1, 2, 3, 4];
 
@@ -392,7 +398,7 @@ export class View {
       if (land.road[tile]) this.#cars(x, y, tile, corners, vx, vy);
       if (land.rail[tile]) this.#trains(x, y, tile, corners, vx, vy);
     }
-    if (land.wire[tile]) this.#wires(x, y, vx, vy, corners);
+    if (land.wire[tile] && !id) this.#wires(x, y, vx, vy, corners);
     if (land.frost[tile])
       this.#shape(x, y, `rgba(226,246,255,${0.35 + Math.min(0.4, land.frost[tile] / 60)})`);
     const { sighting } = city;
@@ -659,41 +665,41 @@ export class View {
     );
   }
 
+  /**
+   * A pole, and its half of each wire to the next one. Zones grow over wires, and then there's no pole any more: the
+   * line goes into the building on one side and comes out on the other. So nothing's drawn on a building, and a pole
+   * only runs a wire to one if the line goes on under it, or ends there. Otherwise a street would be a cobweb.
+   */
   #wires(x, y, vx, vy, corners) {
     const { city, pen } = this;
     const { land } = city;
-    const isOver = land.building[at(x, y)];
-    const lift = this.#lift(corners, 0.5, 0.5);
-    const [px, py] = this.spot(vx + 0.5, vy + 0.5, lift);
-    if (!isOver) this.#stand(polePicture(0), [px, py + QUARTER]);
+    const [px, py] = this.spot(vx + 0.5, vy + 0.5, this.#lift(corners, 0.5, 0.5));
+    this.#stand(polePicture(0), [px, py + QUARTER]);
     pen.strokeStyle = city.hot[at(x, y)] ? '#ffb347' : '#2b2430';
     pen.lineWidth = 1;
-    for (const [bit, dx, dy] of SIDES[this.turn]) {
-      if (!isOnMap(x + dx, y + dy)) continue;
-      const other = at(x + dx, y + dy);
-      const isPole = land.wire[other];
-      if (!isPole && !land.building[other] && !land.zone[other]) continue;
-      // Each tile only draws its own half, so nothing's drawn twice.
-      const [ux, uy] = [
-        [0, -0.5],
-        [0.5, 0],
-        [0, 0.5],
-        [-0.5, 0],
-      ][Math.log2(bit)];
-      const [ex, ey] = this.spot(
-        vx + 0.5 + ux,
-        vy + 0.5 + uy,
-        this.#lift(corners, 0.5 + ux, 0.5 + uy),
-      );
-      for (const side of [-5, 5]) {
+    const sides = SIDES[this.turn]
+      .filter(([, dx, dy]) => isOnMap(x + dx, y + dy))
+      .map(([bit, dx, dy]) => {
+        const other = at(x + dx, y + dy);
+        const [ux, uy] = HALFWAY[Math.log2(bit)];
+        return { ux, uy, isWire: land.wire[other], isBuilt: land.building[other] };
+      });
+    const isEnd = sides.filter(({ isWire }) => isWire).length < 2;
+    for (const { ux, uy, isWire, isBuilt } of sides) {
+      if (!isWire && !(isBuilt && isEnd)) continue;
+      const lift = this.#lift(corners, 0.5 + ux, 0.5 + uy);
+      // To the next pole, it's half the way, and the other pole draws the rest. To a building, it's as far as the wall.
+      const far = isBuilt ? 1.45 : 1;
+      const [ex, ey] = this.spot(vx + 0.5 + ux * far, vy + 0.5 + uy * far, lift);
+      for (const side of isBuilt ? [0] : [-5, 5]) {
         const [wx, wy] = ux ? [side, side / 2] : [side, -side / 2];
         pen.beginPath();
         pen.moveTo(px - wx, py - 27 + wy);
         pen.quadraticCurveTo(
           (px + ex) / 2 - wx,
-          (py + ey) / 2 - 22 + wy,
+          (py + ey) / 2 - (isBuilt ? 17 : 22) + wy,
           ex - wx,
-          ey - (isPole ? 21 : 14) + wy,
+          ey - (isBuilt ? 11 : 21) + wy,
         );
         pen.stroke();
       }
