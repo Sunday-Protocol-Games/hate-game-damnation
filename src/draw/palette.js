@@ -82,6 +82,10 @@ export const COLORS = {
   '*sign': '#ff6b9d',
   '*halo': '#fff6c4',
   '*screen': '#7ff0b2',
+  // The fire of angels is green and blue, round a white core. Hell's is orange
+  '*core': '#f6fffb',
+  '*emerald': '#2fd07a',
+  '*skyfire': '#4fb8f0',
 };
 
 /** What a window looks like when the hellfire's off. */

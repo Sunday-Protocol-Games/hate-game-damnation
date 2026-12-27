@@ -308,6 +308,16 @@ export const angel = () => {
     .box(43, 38, 36, 2, 9, 12, 'bone')
     .box(45, 39, 38, 1, 7, 8, 'white')
     .line(34, 20, 52, 42, 16, 44, 'white', 5)
-    .line(42, 16, 44, 56, 12, 74, '*flame', 2);
+    .line(41, 16, 42, 43, 16, 46, 'gold', 3)
+    .line(43, 16, 47, 55, 12, 74, '*core', 2);
+  // Flames lick up along both sides of the blade, green and blue in turn
+  for (let step = 0; step < 9; step++) {
+    const along = 0.06 + step * 0.11;
+    const [x, y, z] = [43 + 12 * along, 16 - 4 * along, 47 + 27 * along];
+    const long = 5 - step * 0.25;
+    m.line(x + 2, y - 1, z, x + 3.5, y - 1.5, z + long, step % 2 ? '*skyfire' : '*emerald', 2);
+    m.line(x - 2, y + 2, z, x - 1.5, y + 2.5, z + long, step % 2 ? '*emerald' : '*skyfire', 2);
+  }
+  m.line(55, 12, 74, 57, 11, 80, '*emerald', 2);
   return m;
 };

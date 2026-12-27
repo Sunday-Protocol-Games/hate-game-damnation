@@ -20,7 +20,7 @@ It's a city builder: a whole one, of the serious kind, with zones, wires, pipes,
 | | |
 |---|---|
 | ![Small pits, each with a cauldron, a waiting line or a small red tower](docs/pictures/pits.png) | **The damned** pay by the head, and more if they're unhappier. Put them beside a power plant. If they aren't unhappy enough, they begin to hope, and then they sing |
-| ![An angel of white stone, four times as tall as the shops, walking through a shopping street with a flaming sword](docs/pictures/angel.png) | **Heaven** drops in now and then. It's always quite sure of itself, and it isn't insured |
+| ![An angel of white stone, four times as tall as the shops, walking through a shopping street with a sword of green and blue fire](docs/pictures/angel.png) | **Heaven** drops in now and then. It's always quite sure of itself, and it isn't insured |
 | ![A small, baggy, pink animal in tears, in a clearing](docs/pictures/squonk.png) | **The shy ones** live here as well. Your money has their faces on one side, and on the other side the part that most witnesses describe. Catch sight of one and you get its coin |
 
 - A map of 128 by 128 tiles, and the city fills your whole window
@@ -41,6 +41,12 @@ npm run dev
 Then open <http://localhost:4600/>. You need [Node](https://nodejs.org/) 22 or newer, and nothing else: there are no packages to install.
 
 The game shows you what to do on your first day. After that there's a [complete walkthrough](docs/WALKTHROUGH.txt), by somebody who has thought about this more than is good for anyone.
+
+## The handbook
+
+![Four pages of the handbook: the brick-red cover; a leather chair alone on a red plain; Lord Aurelian Vex, a pale demon in velvet, on the damned; and Zeb Zipp, a blue demon with a very wide grin, whose chapter on coins has been corrected in ink by the Treasurer](docs/pictures/manual.jpg)
+
+There's a [handbook](manual/damnation-manual.pdf), as there used to be one in the box: forty pages, left in the desk by the last Commissioner. It has your first day in it tile by tile, a chapter by each of the advisors, what everything costs, and the sad history of the chair. There's a [booklet](manual/damnation-manual-booklet.pdf) too, to print, fold and staple. Its prices are read from the game's own files when it's made, so they can't be wrong. The chair is another matter.
 
 ![The title, over a city that drifts slowly by](docs/pictures/title.png)
 

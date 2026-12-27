@@ -228,10 +228,16 @@ button.small {
   min-height: 48px;
   clip-path: none;
 }
+/* When the numbers get long, the city's name gives way, and never the buttons */
+#bar > * {
+  flex-shrink: 0;
+}
 #bar .who {
   display: flex;
   gap: 12px;
   white-space: nowrap;
+  flex-shrink: 1;
+  min-width: 0;
 }
 #bar .who strong {
   max-width: 15ch;
@@ -239,6 +245,7 @@ button.small {
   text-overflow: ellipsis;
 }
 #bar .date {
+  flex-shrink: 0;
   min-width: 14ch;
 }
 #bar .stat {
