@@ -2,7 +2,7 @@
 
 **A Humans & Tax Evasion Adventure**
 
-![A large city in Hell, seen from above at a slant. Purple apartment houses stand on one side, black and red institutions on the other, and between them are shops with awnings, power plants with three chimneys each, a lake of lava, and one very busy road](docs/pictures/city.png)
+<p align="center"><img src="art/cover.jpg" alt="The box. A brick-red iron machine, as round as an old stove, stands on four goat’s hooves on a cliff above Hell at dusk, with rivers of lava, two far-off cities and an erupting volcano behind it. It has brass horns that let off steam, and it wears the title, Eminent Damnation, in fat cream letters. Its window looks down on a lamplit city, which an angel of white stone is walking through with a flaming sword. A sign says: Build a City in Hell. Below are a wheel marked Budget, a tap marked Coffee that fills a tin cup, a dial marked Misery that somebody has taped in place, and a lever marked Trouble. A small rabbit with antlers sits beside a stack of copper coins and five keys: a snowflake, a music note, a rubber stamp, a tentacle, and a halo and wings that are nearly worn away." width="520"></p>
 
 Central has given you a piece of Hell, 20,000 coins and a contract. You're to build a city on it. The damned will live there, and they must be miserable, because that's what Central pays for. Your staff will live there too, and they must be content, or they'll go and work for somebody else.
 
@@ -14,6 +14,8 @@ Central has given you a piece of Hell, 20,000 coins and a contract. You're to bu
 ## What it is
 
 It's a city builder: a whole one, of the serious kind, with zones, wires, pipes, taxes, trains, laws, maps, graphs and a newspaper. The jokes are in the city. The controls work.
+
+![A large city in Hell, seen from above at a slant. Purple apartment houses stand on one side, black and red institutions on the other, and between them are shops with awnings, power plants with three chimneys each, a lake of lava, and one very busy road](docs/pictures/city.png)
 
 | | |
 |---|---|
