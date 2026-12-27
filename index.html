@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- Copyright 2027 Sunday Protocol Games -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eminent Damnation: A Humans &amp; Tax Evasion Adventure</title>
+    <meta
+      name="description"
+      content="Build a city in Hell. The damned must be miserable, the staff must be content, and they all use the same roads."
+    />
+    <link rel="icon" href="content/art/icon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- tools/build.js adds a preload for every module here. -->
+    <script type="module" src="src/page.js"></script>
+  </head>
+  <body>
+    <canvas
+      id="city"
+      tabindex="0"
+      role="application"
+      aria-label="The city. Arrow keys move the marker, Enter uses the tool, and I says what is there."
+    ></canvas>
+    <main id="title">
+      <div class="plaque">
+        <h1><small>A Humans &amp; Tax Evasion Adventure</small>Eminent Damnation</h1>
+        <p>
+          Build a city in Hell. The damned must be miserable, the staff must be content, and they
+          all use the same roads.
+        </p>
+        <div class="menu">
+          <button type="button" id="continue" class="main" hidden>Go on</button>
+          <button type="button" id="new" class="main">A new city</button>
+          <button type="button" id="contracts">Contracts</button>
+          <button type="button" id="open">Open a city</button>
+          <button type="button" id="settings">Options</button>
+          <button type="button" id="more">Help</button>
+        </div>
+        <p class="age">
+          For mature audiences, 18 and up.*
+          <span
+            >*There is nothing in here that would harm a 13-year-old. They just have not suffered
+            enough to enjoy it.</span
+          >
+        </p>
+        <p class="age">© 2027 Sunday Protocol Games. Published by MINE, which does not exist.</p>
+      </div>
+    </main>
+    <div id="play" hidden>
+      <div id="bar"></div>
+      <div id="tools" role="toolbar" aria-label="Tools" aria-orientation="vertical"></div>
+      <div id="tray" hidden></div>
+      <div id="side">
+        <canvas id="minimap" role="img"></canvas>
+        <div class="turns">
+          <button type="button" id="left" title="Turn (Q)" aria-label="Turn left">
+            <i class="glyph left"></i>
+          </button>
+          <button type="button" id="right" title="Turn (E)" aria-label="Turn right">
+            <i class="glyph right"></i>
+          </button>
+          <button type="button" id="nearer" title="Nearer (+)" aria-label="Nearer">+</button>
+          <button type="button" id="farther" title="Farther (−)" aria-label="Farther">−</button>
+          <button
+            type="button"
+            id="under"
+            title="Underground (U)"
+            aria-label="Underground"
+            aria-pressed="false"
+          >
+            <i class="glyph under"></i>
+          </button>
+          <button type="button" id="undo" title="Take back (Z)" aria-label="Take back">
+            <i class="glyph undo"></i>
+          </button>
+          <button
+            type="button"
+            id="hide"
+            title="Hide everything but the city (H)"
+            aria-label="Hide everything but the city"
+            aria-pressed="false"
+          >
+            <i class="glyph hide"></i>
+          </button>
+        </div>
+      </div>
+      <div id="foot">
+        <button type="button" id="ticker" hidden></button>
+        <p id="hint" hidden></p>
+      </div>
+    </div>
+    <div id="windows"></div>
+    <p id="live" class="unseen" role="status"></p>
+    <noscript>This city runs on JavaScript, and on nothing else.</noscript>
+  </body>
+</html>

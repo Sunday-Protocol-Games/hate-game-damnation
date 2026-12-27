@@ -1,0 +1,16 @@
+{
+  "name": "damnation",
+  "version": "0.1.0",
+  "description": "A city builder in Hell. The damned must be miserable, the staff must be content, and they share the roads.",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node tools/serve.js",
+    "test": "node --test",
+    "build": "node tools/build.js"
+  }
+}

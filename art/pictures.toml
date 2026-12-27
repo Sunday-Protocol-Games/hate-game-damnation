@@ -1,0 +1,60 @@
+# What the image tool was asked for. tools/pictures.py asks for whatever isn't there yet.
+
+face_style = "A square head-and-shoulders portrait for an advisor's window in a serious city management computer game of 1994, painted in rich gouache with clean shapes and strong light, so that it still reads when it's made very small and reduced to 64 colors. Plain flat dark teal background. The character looks at us. No hands in the picture. No writing, border or logo. It is a demon of an original design, proud, magnificent and entirely serious about municipal administration. Not resembling any real person or any known character."
+coin_style = "Two round collectible metal coins side by side on a perfectly flat, plain, pure white background, seen exactly from the front, the same size, not touching, each with a raised rim with small beads and nothing written on it. Both are struck in the same metal, in soft, rounded, high relief with enamel color inside the relief, like a charming enamel pin. LEFT COIN (heads): the creature below, from the FRONT, whole body, sitting or standing, looking at us, as cute as a plush toy. RIGHT COIN (tails): the very same creature in the very same pose seen exactly from BEHIND, showing its round little rump and its tail, innocent and adorable. An original design in the spirit of old folklore. No writing, no letters, no numbers, no logo, no shadow. The creature: "
+
+[[face]]
+id = "finance"
+ask = "The Treasurer: a very thin old demoness with ledger-gray skin, tiny gold half-moon spectacles on a chain, elegant ram's horns polished like banisters, a high black collar with a brass abacus-bead necklace, and the look of someone who has found four cents missing."
+[[face]]
+id = "heat"
+ask = "The Chief Stoker: a huge cheerful demon with coal-black skin that glows orange in its cracks, singed eyebrows, short broken horns, a brass fireman's helmet worn backwards, a leather apron, a mustache that is slightly on fire."
+[[face]]
+id = "morale"
+ask = "The Director of Discouragement: a tall violet-skinned demon with one long curved horn and one short, heavy sorrowful eyelids, a perfectly pressed dark uniform with a tiny badge, a droopy long face, and a deeply sympathetic expression."
+[[face]]
+id = "roads"
+ask = "The Commissioner of Roads: a stocky demoness with brick-red skin, bull's horns with a reflective orange stripe painted on each, short white hair, an orange high-visibility vest over a tweed suit, a pencil behind a pointed ear, squinting at a distant intersection."
+[[face]]
+id = "staff"
+ask = "The Head of Staff Welfare: a plump kindly demoness with moss-green skin, many small horns like a crown under a knitted beret, a chunky mustard cardigan, large warm yellow eyes, a lanyard, and a determined caring smile with rather a lot of teeth."
+[[face]]
+id = "torment"
+ask = "The Curator of Torments: an exquisitely elegant demon with pale ivory skin, swept-back antelope horns, a burgundy velvet jacket and a cravat, one arched eyebrow, the refined, slightly wounded look of a great artist who has been given a budget."
+[[face]]
+id = "coins"
+ask = "The Coin Man: a lean young demon with sky-blue skin, tiny horns, messy hair, very wide excited sleepless eyes, a gray fleece vest with a quarter zip, wireless earbuds, and a grin of total confidence."
+
+[[coin]]
+id = "jackalope"
+ask = "a jackalope, a round brown hare with small antlers and a fluffy white cotton tail. Metal: copper."
+[[coin]]
+id = "squonk"
+ask = "a squonk of old lumberjack tales: a small, saggy, warty, ill-fitting-skinned round animal like a sad little pig, with enormous wet eyes and a tear on its cheek, so sorry about how it looks. Metal: tarnished bronze."
+[[coin]]
+id = "bigfoot"
+ask = "a bigfoot: a big, shy, shaggy, reddish-brown furry ape-like creature with huge soft feet, caught mid-step. Metal: bronze."
+[[coin]]
+id = "trout"
+ask = "a fur-bearing trout: a plump trout with a thick cozy coat of white fur, standing upright on its tail fin, looking pleased. Metal: silver."
+[[coin]]
+id = "hoopsnake"
+ask = "a hoop snake: a friendly fat striped snake with its own tail in its mouth, forming a wheel, looking rather surprised about it. Metal: brass."
+[[coin]]
+id = "devil"
+ask = "a Pine Barrens devil of colonial folklore: a tiny creature with a horse-like face, little bat wings, hooves and a forked tail, trying to look frightening and failing. Metal: dark iron."
+[[coin]]
+id = "wampus"
+ask = "a wampus cat of Appalachian folklore: a round six-legged wild cat with a very smug face and a thick ringed tail. Metal: brass."
+[[coin]]
+id = "serpent"
+ask = "a lake serpent: a chubby green long-necked serpent with three humps, a small smile and a tartan-free plain neck. Metal: silver."
+[[coin]]
+id = "yeti"
+ask = "a yeti: a very round, very fluffy white creature with a blue face and mittens-like paws, slightly too warm. Metal: silver."
+[[coin]]
+id = "chupacabra"
+ask = "a chupacabra: a small gray-green spiny-backed creature with big black eyes and little fangs, sitting very politely like a dog that has eaten something it shouldn't have. Metal: copper."
+[[coin]]
+id = "kraken"
+ask = "a baby kraken: a round orange octopus-like creature with eight stubby curling arms and one tiny toy-like sailing ship sitting on its head like a hat. Metal: gold."

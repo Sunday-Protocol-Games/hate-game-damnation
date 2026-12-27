@@ -1,0 +1,12 @@
+# Where the pictures come from
+
+| What | How it was made |
+|---|---|
+| Every building, car, tree, creature and icon, and the ground | Written as code in `src/draw/`, 2026-12-27, with an AI model's help. Nothing in them was traced or copied |
+| `art/portraits/*.jpg` (7), the advisors | Made with OpenAI's image tool, through the Codex CLI, 2026-12-27, from the words in `art/pictures.toml`. None is of a real person. Each was looked at: no hands are showing |
+| `art/coins/*.jpg` (11), the coins, heads and tails | The same. The creatures are out of old folklore, and the designs are new |
+| `content/art/advisors/`, `content/art/coins/` | The above, made small, with fewer colors, by `tools/shrink.py` |
+| `content/art/coins/blank.png`, `content/art/icon.png` | Made by `tools/shrink.py`, and from the game's own models |
+| `content/fonts/midway.woff2` | Drawn for these games, square by square, for *Abandon Hope, All Ye Who Park Here* |
+
+The tunes in `content/tunes.js` were written for this game. "Cryptid Coins" are Jaki's idea.

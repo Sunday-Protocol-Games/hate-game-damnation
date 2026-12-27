@@ -1,0 +1,334 @@
+===============================================================================
+
+                        E M I N E N T   D A M N A T I O N
+
+                        A Humans & Tax Evasion Adventure
+
+                    THE COMPLETE WALKTHROUGH, version 1.0
+                             for game version 0.1.0
+
+===============================================================================
+
+CONTENTS
+
+   1. Before you start
+   2. The one idea
+   3. The opening, tile by tile
+   4. 1901 to 1920: growing without going broke
+   5. 1920 onward: growing upward
+   6. The numbers
+   7. What everything costs
+   8. When things go wrong
+   9. The five contracts
+  10. The album (all 12 coins)
+  11. Cheat codes
+  12. Legal
+
+
+===============================================================================
+1. BEFORE YOU START
+===============================================================================
+
+This isn't the kind of game that has an ending, so there is nothing here to
+spoil, except the pleasure of finding out by yourself that a school should not
+be next to a Brimstone Burner. If you want that, stop at section 3.
+
+- Start on "Generous" terms. There is no shame in it. The contract is the same
+  and nobody at Central reads them.
+- Z takes back the last thing you built, and gives the coins back. Use it all
+  the time. It is not cheating. Section 11 is cheating.
+- Time stands still until you press play. Build the whole opening first.
+- Save in a drawer (City, at the top right) before anything stupid.
+
+
+===============================================================================
+2. THE ONE IDEA
+===============================================================================
+
+Some places in a city are GRIM. Power plants make it, pits make it, jammed
+roads make it, and so does everything on the Grim list.
+
+   The DAMNED should live where it's grim. Central pays more for them.
+   The STAFF should live where it isn't. They pay more tax there, and stay.
+
+Every nine of the damned need one demon to look after them, and the demon has
+to be able to drive to work. So you can't just put the two at opposite ends of
+the map. Everything in this walkthrough is about that distance. My number is
+TEN TILES between the last pit and the first home.
+
+
+===============================================================================
+3. THE OPENING, TILE BY TILE
+===============================================================================
+
+You begin with a stub of road that comes in from the edge of the map. That is
+the only way in, so never bulldoze it. "Across" means along the road, away from
+the edge, counted from the end of the stub.
+
+   1. ROAD. Drag it on, 26 tiles across.
+   2. BRIMSTONE BURNER. Against the road, on whichever side has more room, from
+      3 tiles across. It is 3 by 3, and the mouse holds it by its middle.
+   3. TORMENT, LIGHT. Right after the burner, on the same side, 8 across and 3
+      deep. Because it touches the burner, it needs no wire.
+   4. QUARTERS, LIGHT. The OTHER side of the road, starting 14 tiles across, 11
+      across and 3 deep.
+   5. TRADE, LIGHT. The same side as the pits, starting 15 tiles across, 6
+      across and 2 deep. That leaves one empty tile between them and the pits.
+   6. WIRE. On that empty tile, and on the road beside it. Now the pits, the
+      shops and the homes across the road are all joined up. Zones pass
+      hellfire on by themselves. Roads do not. This is the mistake that
+      everybody makes, and I made it for an hour.
+   7. Press 3, for full speed.
+
+The first of them come within a couple of months. When the money has stopped
+going down, and not before:
+
+   8. COFFEE ROASTER behind the homes, a wire to it, and a pipe from it down
+      through the homes. A pipe serves everything within 3 tiles.
+   9. THE LONG LINE, touching the pits. Watch the misery go up. Watch Central's
+      money go up. You now understand the whole game.
+
+
+===============================================================================
+4. 1901 TO 1920: GROWING WITHOUT GOING BROKE
+===============================================================================
+
+The three bars at the top are the only instructions you need. Q is Quarters, T
+is Trade, D is the Damned. Zone what is high. Don't zone what isn't: an empty
+zone earns nothing, and you will want the coins.
+
+Do these, in this order, one at a time, and wait until you are making money
+again after each:
+
+   - an Office of Discouragement by the pits, when the staff is about 300. It
+     keeps hope down. A pit at 100 percent hope sings, and some of them leave.
+   - Stokers in the middle. They thaw things.
+   - an Infirmary and a Night School by the homes.
+   - a second Burner, BEFORE you need it. Look at Hellfire in the Maps window,
+     or listen to the Chief Stoker, who will mention it. He mentions it a lot.
+
+If the money goes down:
+
+   - Taxes to 9 percent. They grumble. At 7 they don't.
+   - The laws called Icebreakers and One Chair Too Few. They cost next to
+     nothing, and the damned pay better for them.
+   - NEVER turn a department below 70 percent. See section 8.
+
+Certificates are 5,000 coins each, at interest, ten at most. One in the first
+year is reasonable. Four is a personality.
+
+
+===============================================================================
+5. 1920 ONWARD: GROWING UPWARD
+===============================================================================
+
+Dense zones cost twice as much and hold many times as many. They only grow tall
+with COFFEE, so lay the pipe first. You can drag a dense zone over a light one.
+
+A tall city jams. In order of what helps:
+
+   - a second road between the two halves. Then a third.
+   - a Bus Depot (from 1921). Everybody within reach drives less.
+   - Track, with a Station at each end, touching it. Each station needs
+     hellfire, and serves the homes and jobs within 7 tiles.
+   - the Carpool Lanes law: about a fifth fewer cars.
+
+Jams are grim. A jam beside the pits is worth money. A jam beside the homes is
+an emergency.
+
+The Perpetual Meeting (1950) replaces five Burners. The Comment Thread (1995)
+replaces everything.
+
+
+===============================================================================
+6. THE NUMBERS
+===============================================================================
+
+   A lot has to be within          3 tiles of a road
+   A coffee pipe serves            3 tiles around it
+   One demon looks after           9 of the damned
+   Out of 100 staff, workers are   52
+   The tax that nobody minds       7 percent
+   A certificate                   5,000 coins, 10 at most
+   Months without a coin           14, and then you are replaced (you may stay
+                                   on as a ghost, and keep building)
+   Honors                          a house at 1,500 staff, a statue at 5,000,
+                                   a hall at 12,000, and the Tower of Hold at
+                                   60,000 of the damned. They are free. Put the
+                                   Tower by the pits, and the rest by homes.
+
+
+===============================================================================
+7. WHAT EVERYTHING COSTS
+===============================================================================
+
+Prices never change. The columns are the price, what it costs every month, and
+the first year when you can have it.
+
+HELLFIRE
+
+   Brimstone Burner             3000    45  1900  makes 260 hellfire
+   Soul Treadmills              1800    20  1900  hellfire from nearby pits
+   Lava Tap                     5200    38  1920  makes 420 hellfire; by lava
+   Perpetual Meeting           14000    90  1950  makes 1300 hellfire
+   Comment Thread              42000   180  1995  makes 4200 hellfire
+
+COFFEE
+
+   Coffee Roaster                900    14  1900  makes 900 coffee
+   Percolator                    250     4  1900  makes 220 coffee
+   Espresso Works               6500    55  1961  makes 5200 coffee
+
+SERVICES
+
+   Stokers' Station              700    32  1900  reaches 17
+   Office of Discouragement      800    36  1900  reaches 17
+   Night School                  600    24  1900  reaches 15
+   Night College                3200    80  1915  reaches 34
+   Infirmary                    1100    40  1900  reaches 19
+
+NICE THINGS, FOR THE STAFF
+
+   Small Garden                   40   0.6  1900  pleasant 20, reaches 4
+   Park                          420     6  1900  pleasant 52, reaches 9
+   Lava Beach                    900     9  1912  pleasant 46, reach 9; by lava
+   Hellhound Park               2400    30  1925  pleasant 40, reaches 14
+   Arena                        6000    70  1935  pleasant 36, reaches 22
+
+GRIM THINGS, FOR THE DAMNED
+
+   The Long Line                 350     5  1900  grim 46, reaches 8
+   Loudspeaker                   220     4  1926  grim 36, reaches 7
+   Cart Yard                     800     8  1937  grim 58, reaches 9
+   Hold Music Pavilion          1500    16  1962  grim 70, reaches 11
+   Leaf Blower Range            2200    20  1977  grim 88, reaches 12
+   Slide Theater                3000    24  1987  grim 96, reaches 13
+   Password Bureau              4200    30  1999  grim 108, reaches 14
+   Reply-All Exchange           9000    52  2006  grim 130, reaches 19
+
+ROADS AND TRAINS
+
+   Bus Depot                     700    26  1921  reaches 15
+   Station                       400    10  1900
+
+MONEY, OR SO THEY SAY
+
+   Coin Mine                    5000    60  1920
+   The Exchange                 8000    40  1929
+
+For each tile: light zone 5, dense zone 10, road 10 (over lava 60), track 22
+(over lava 90), wire 3 (over lava 12), pipe 4, trees 3, moving land 25.
+
+THE COIN MINE burns 520 hellfire. That is two whole Burners. It earns 170 times
+whatever a coin is worth today, which may be a great deal, or six coins. It is
+not an investment. It is a mood.
+
+THE EXCHANGE lets you bet on what a coin is worth. Now and then it loses
+two thirds of its value, or more, overnight. If you play, sell when you have
+doubled. You won't.
+
+
+===============================================================================
+8. WHEN THINGS GO WRONG
+===============================================================================
+
+THE COLD spreads from lot to lot. Stokers thaw it, so have them reach all
+of the city. Bulldoze a gap if you're desperate.
+
+AN ANGEL walks through whatever is in front of it for 26 days. Nothing
+stops it. Save your coins, and rebuild.
+
+HOPE is a pit that has started singing. It spreads to pits nearby. More
+Discouragement, and more grimness.
+
+AN AUDIT takes three months. If any department has less than 70 percent of its
+money, or you're out of coins, you're fined. If not, they give YOU money. So
+when they are announced, open Budget and set everything back to 100.
+
+THE KRAKEN only takes what is on the shore. Look for the coin. (Section 10.)
+
+DARK BUILDINGS mean too little hellfire, or a gap in the wire. The far end of
+town goes dark first, so that is where to look.
+
+
+===============================================================================
+9. THE FIVE CONTRACTS
+===============================================================================
+
+THE BACKLOG. Hold 20,000 of the damned, at 70 percent misery or more, before
+the end of 1930. There are 9,000 at the gate already, so zone a lot of Torment
+and then as many homes as you can, because what you'll run out of is staff.
+
+A COLD CONTRACT. Have a staff of 5,000 before the end of 1940. It freezes every
+nine months. Two Stokers' Stations before anything pleasant, and never let the
+homes grow past where they reach.
+
+THE FOUNDER HAS LEFT. Pay back all ten certificates before the end of 1955. The
+first thing to do is BULLDOZE THE MINE. It burns twice what the Burner makes
+and earns less than it costs. Take the Exchange down too. Then build a normal
+town.
+Don't pay anything back until about 1935: a coin spent on homes earns more than
+the interest.
+
+BOTH SIDES OF THE RIVER. Have a staff of 3,000 west of the river, and 6,000 of
+the damned east of it, before the end of 1950. A bridge is only a road that
+costs 60 a tile. Build two. Everybody goes to work over them.
+
+MODERN TIMES. Have a staff of 20,000, and 80 percent misery among at least
+40,000 of the damned, before the end of 2030. Everything is on offer from the
+start. Buy the grim things first. The Reply-All Exchange (2006) is the
+grimmest thing that anybody has ever invented.
+
+
+===============================================================================
+10. THE ALBUM (ALL 12 COINS)
+===============================================================================
+
+Every so often you hear a ring, and the paper says where. Click the headline,
+and the view goes there. Click the creature within 24 days. A new one is worth
+600 coins, and one that you have already is worth 150.
+
+   The Jackalope               open ground
+   The Squonk                  thick woods
+   Bigfoot                     thick woods
+   The Fur-Bearing Trout       lava
+   The Hoop Snake              a quiet road
+   The Devil of the Pine Barrens   an empty building
+   The Wampus Cat              an empty lot, or rubble
+   The Lake Serpent            far out in the lava
+   The Yeti                    high ground, or wherever it freezes
+   The Chupacabra              beside a garden, a park or a kennel
+   The Kraken                  the shore
+   The Blank                   you can't see it. It comes by mail, with 2,000
+                               coins, when you have the other eleven
+
+So leave some woods standing, leave a hill, and don't pave the whole shore. On
+"Dry land" there is no lava until you pour some, and five tiles in a cross are
+enough for the Serpent.
+
+
+===============================================================================
+11. CHEAT CODES
+===============================================================================
+
+Open Land, choose Sign, and put a sign anywhere. If it says one of these, it
+comes true. Capitals don't matter. It works once for each sign that you put up.
+
+   EXPENSE IT                  10,000 coins
+   NO MORE ROOM                2,000 more of the damned at the gate
+   I KNOW A GUY                everything is invented already
+   BE NOT AFRAID               the cold, the angel, the auditors and the
+                               singing all go away
+   HERE KITTY                  a shy one that you haven't got turns up
+
+
+===============================================================================
+12. LEGAL
+===============================================================================
+
+Copyright 2027 Sunday Protocol Games. You may print this. You may not sell it,
+and you may not leave it next to the Exchange.
+
+For mature audiences, 18 and up.*
+*There is nothing in here that would harm a 13-year-old. They just have not
+suffered enough to enjoy it.
